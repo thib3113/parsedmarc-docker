@@ -1,5 +1,5 @@
 # parsedmarc docker image
-Last check : <!-- START last_run_sync -->`2026-12-09T00:29:47.713Z`<!-- END last_run_sync -->
+Last check : <!-- START last_run_sync -->`2026-12-10T00:34:08.523Z`<!-- END last_run_sync -->
 
 Last Release : <!-- START latest_release_version -->`11.3.0`<!-- END latest_release_version -->
 
